@@ -22,3 +22,12 @@ conformance claims require full official-protocol runs.
 6. No universal score across incompatible benchmark populations.
 
 See METHODOLOGY.md for the full spec and RESULTS.md for measured rows.
+
+## Repository structure
+- `banks/` — frozen task-bank manifests (sha-asserted before every run)
+- `runners/` — isolation-conformant solver + independent evaluator
+- `METHODOLOGY.md` — the measurement contract
+- `RESULTS.md` — indexed measured rows (receipt-anchored)
+
+Runners are stdlib-only Python; point them at any OpenAI-compatible lane
+(`XCOM_LLM_ENDPOINT` env; Responses-API class models use the sibling client in aix-juice).
