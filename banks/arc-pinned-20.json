@@ -1,0 +1,27 @@
+{
+ "manifest": "jedi-xcom/xcom-benchmarks v1",
+ "source": "ARC-AGI-2 official evaluation split (arcprize.org)",
+ "tasks": [
+  "0934a4d8.json",
+  "135a2760.json",
+  "136b0064.json",
+  "13e47133.json",
+  "142ca369.json",
+  "16b78196.json",
+  "16de56c4.json",
+  "1818057f.json",
+  "195c6913.json",
+  "1ae2feb7.json",
+  "20270e3b.json",
+  "20a9e565.json",
+  "21897d95.json",
+  "221dfab4.json",
+  "247ef758.json",
+  "269e22fb.json",
+  "271d71e2.json",
+  "28a6681f.json",
+  "291dc1e1.json",
+  "2b83f449.json"
+ ],
+ "note": "task identity asserted via sha before every run; filenames here are the official public ids"
+}
