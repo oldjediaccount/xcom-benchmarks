@@ -1,20 +1,16 @@
 name: repo-integrity-gate
 "on": [push, pull_request]
-
 permissions:
   contents: read
-
 jobs:
   integrity:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Bank manifests parse
-        run:
-          python3 -c "import json,glob;[json.load(open(f)) for f in glob.glob('banks/*.json')];print('banks-ok')"
+        run: python3 -c "import json,glob;[json.load(open(f)) for f in glob.glob('banks/*.json')];print('banks-ok')"
       - name: Runner syntax gate
-        run:
-          python3 -c "import py_compile,glob;[py_compile.compile(f,doraise=True) for f in glob.glob('runners/*.py')];print('runners-ok')"
+        run: python3 -c "import py_compile,glob;[py_compile.compile(f,doraise=True) for f in glob.glob('runners/*.py')];print('runners-ok')"
       - name: Contract files present
         run: test -f METHODOLOGY.md && test -f RESULTS.md && echo contract-present
       - name: Secrets sweep
