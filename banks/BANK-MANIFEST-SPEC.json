@@ -1,0 +1,18 @@
+{
+ "manifest_spec": "xcom.xamp.bank-manifest/v1",
+ "_how_to_add_a_bank": [
+  "1. freeze the subset (seeded split, deterministic)",
+  "2. sha256 every task file + the manifest itself",
+  "3. record: source, official version, licence, task ids, per-task digests, full-bank digest",
+  "4. register in this directory as banks/<name>.json + update README structure table",
+  "5. the CI gate (rec 2, Action pending) asserts sha + INDEX consistency on every push"
+ ],
+ "registered_banks": [
+  "arc-pinned-20 (SHA16 <filled-at-run> \u2014 see arc-bank receipt in RESULTS.md lineage)"
+ ],
+ "planned_banks": [
+  "math-500-subset",
+  "gpqa-diamond-subset",
+  "g08-successor-20 (in-house)"
+ ]
+}
